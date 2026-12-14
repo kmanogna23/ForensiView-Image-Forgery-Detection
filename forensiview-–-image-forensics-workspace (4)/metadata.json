@@ -1,0 +1,6 @@
+{
+  "name": "ForensiView – Image Forensics Workspace",
+  "description": "Professional digital image forensics tool for Error Level Analysis (ELA) and metadata inspection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
