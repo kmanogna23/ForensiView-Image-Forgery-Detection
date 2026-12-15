@@ -82,7 +82,7 @@ python -m streamlit run app.py
 ### 5. Open in Browser
 
 The application will be available at:
-
+localhost and public 
 ```text
 http://localhost:8501
 
@@ -108,6 +108,7 @@ ForensiView is an image analysis and forensic assistance tool. Error Level Analy
 ## 👩‍💻 Developed By
 
 **ForensiView – Image Forgery Detection System**
+
 Manogna
 
 Developed using Python and Streamlit.
